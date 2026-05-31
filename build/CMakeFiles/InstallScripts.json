@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/work/code/mower/src/bt_encrypt_sdk/build/cmake_install.cmake",
+		"/Users/work/code/mower/src/bt_encrypt_sdk/build/demo/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

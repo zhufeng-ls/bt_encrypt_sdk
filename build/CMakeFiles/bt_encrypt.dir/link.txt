@@ -1,0 +1,2 @@
+/usr/bin/ar qc libbt_encrypt.a CMakeFiles/bt_encrypt.dir/src/aes_manager.cpp.o CMakeFiles/bt_encrypt.dir/src/auth_manager.cpp.o
+/usr/bin/ranlib libbt_encrypt.a

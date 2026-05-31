@@ -1,0 +1,15 @@
+/Users/work/code/mower/src/bt_encrypt_sdk/build/CMakeFiles/bt_encrypt.dir
+/Users/work/code/mower/src/bt_encrypt_sdk/build/CMakeFiles/edit_cache.dir
+/Users/work/code/mower/src/bt_encrypt_sdk/build/CMakeFiles/rebuild_cache.dir
+/Users/work/code/mower/src/bt_encrypt_sdk/build/CMakeFiles/list_install_components.dir
+/Users/work/code/mower/src/bt_encrypt_sdk/build/CMakeFiles/install.dir
+/Users/work/code/mower/src/bt_encrypt_sdk/build/CMakeFiles/install/local.dir
+/Users/work/code/mower/src/bt_encrypt_sdk/build/CMakeFiles/install/strip.dir
+/Users/work/code/mower/src/bt_encrypt_sdk/build/demo/CMakeFiles/demo_encrypt_test.dir
+/Users/work/code/mower/src/bt_encrypt_sdk/build/demo/CMakeFiles/demo_tcp_device.dir
+/Users/work/code/mower/src/bt_encrypt_sdk/build/demo/CMakeFiles/edit_cache.dir
+/Users/work/code/mower/src/bt_encrypt_sdk/build/demo/CMakeFiles/rebuild_cache.dir
+/Users/work/code/mower/src/bt_encrypt_sdk/build/demo/CMakeFiles/list_install_components.dir
+/Users/work/code/mower/src/bt_encrypt_sdk/build/demo/CMakeFiles/install.dir
+/Users/work/code/mower/src/bt_encrypt_sdk/build/demo/CMakeFiles/install/local.dir
+/Users/work/code/mower/src/bt_encrypt_sdk/build/demo/CMakeFiles/install/strip.dir
